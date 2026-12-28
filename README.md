@@ -45,13 +45,13 @@ while (alive) {
 - 📫 **Portfolio:** [iliyasarete.github.io](https://iliyasarete.github.io)
 
 <div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=iliyasarete&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&border_radius=18" height="170" alt="GitHub stats"/>
-<img src="https://github-readme-streak-stats.demolab.com/?user=iliyasarete&theme=tokyonight&hide_border=true&border_radius=18" height="170" alt="GitHub streak stats"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=iliyasarete&theme=tokyonight" height="170" alt="GitHub profile details"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=iliyasarete&theme=tokyonight" height="170" alt="GitHub stats"/>
 </div>
 
 <div align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=iliyasarete&layout=compact&theme=tokyonight&hide_border=true&border_radius=18&langs_count=8" height="155" alt="Top languages"/>
-<img src="https://github-profile-trophy.vercel.app/?username=iliyasarete&theme=tokyonight&no-bg=true&margin-w=15&rank=SECRET%2CAAA%2CAA%2CA%2CB%2CC" height="155" alt="GitHub trophies"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=iliyasarete&theme=tokyonight" height="155" alt="Repositories per language"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=iliyasarete&theme=tokyonight&utcOffset=5.5" height="155" alt="Most productive time"/>
 </div>
 
 ---
