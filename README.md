@@ -2,8 +2,8 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=220&section=header&text=Ilyas%20Arete&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=32&desc=Talk%20·%20Sketch%20·%20Build%20·%20Launch&descAlignY=56&descSize=18" width="100%" alt="Neon wave header — Ilyas Arete"/>
 
-<a href="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=850&color=F472B6&center=true&vCenter=true&width=720&lines=Web+Developer+%7C+Builder+%7C+Problem+Solver;AES-256+%7C+WebAudio+%7C+Canvas+%7C+Web+Crypto;10+live+products.+Zero+install.+Zero+sign-up.;Open+it+—+it+works.">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=850&color=F472B6&center=true&vCenter=true&width=720&lines=Web+Developer+%7C+Builder+%7C+Problem+Solver;AES-256+%7C+WebAudio+%7C+Canvas+%7C+Web+Crypto;10+live+products.+Zero+install.+Zero+sign-up.;Open+it+—+it+works." alt="Typing animation"/>
+<a href="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=850&color=F472B6&center=true&vCenter=true&width=720&lines=Web+Developer+%7C+Builder+%7C+Problem+Solver;AES-256+%7C+WebAudio+%7C+Canvas+%7C+Web+Crypto;11+live+products.+Zero+install.+Zero+sign-up.;Open+it+—+it+works.">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=850&color=F472B6&center=true&vCenter=true&width=720&lines=Web+Developer+%7C+Builder+%7C+Problem+Solver;AES-256+%7C+WebAudio+%7C+Canvas+%7C+Web+Crypto;11+live+products.+Zero+install.+Zero+sign-up.;Open+it+—+it+works." alt="Typing animation"/>
 </a>
 
 <a href="https://komarev.com/ghpvc/?username=iliyasarete&label=PROFILE%20VIEWS&color=00F5D4&style=for-the-badge"><img src="https://komarev.com/ghpvc/?username=iliyasarete&label=PROFILE%20VIEWS&color=00F5D4&style=for-the-badge" alt="Profile views"/></a>
@@ -41,7 +41,7 @@ while (alive) {
 
 - 🔐 I build **real systems** — AES-256 encryption, synthesized audio, canvas engines, CSV parsers, quiz generators
 - ⚡ **Zero-build philosophy:** no installs, no sign-ups, no servers — just open and go
-- 🎯 **10 live products** and counting, every single one works in your browser right now
+- 🎯 **11 live products** and counting, every single one works in your browser right now
 - 📫 **Portfolio:** [iliyasarete.github.io](https://iliyasarete.github.io)
 
 <div align="center">
@@ -85,6 +85,7 @@ while (alive) {
 
 | | Project | What it does | |
 |:---:|---|---|---|
+| 🌀 | **ChaosLab** | Turing **reaction-diffusion patterns** that grow themselves, **N-body gravity** slingshot sandbox (binary stars · figure-eight), **double-pendulum chaos** diverging live | [▶ Live](https://iliyasarete.github.io/ChaosLab/) · [💻 Code](https://github.com/iliyasarete/ChaosLab) |
 | 🔐 | **CipherVault** | Real **AES-256-GCM** file/text encryption (PBKDF2 ×210k), Caesar auto-cracker, secret locker | [▶ Live](https://iliyasarete.github.io/CipherVault/) · [💻 Code](https://github.com/iliyasarete/CipherVault) |
 | 🎛️ | **BeatForge** | Browser music studio — synthesized drums, piano synth, visualizer, recorder. **Zero audio files** | [▶ Live](https://iliyasarete.github.io/BeatForge/) · [💻 Code](https://github.com/iliyasarete/BeatForge) |
 | ⚡ | **CodeForge** | Live HTML/CSS/JS playground — sandboxed preview, console bridge, templates, export | [▶ Live](https://iliyasarete.github.io/CodeForge/) · [💻 Code](https://github.com/iliyasarete/CodeForge) |
