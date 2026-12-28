@@ -1,100 +1,147 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,14,37&height=210&section=header&text=Ilyas%20Arete&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=34&desc=Talk%20·%20Sketch%20·%20Build%20·%20Launch&descAlignY=58&descSize=17" width="100%" alt="header"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=220&section=header&text=Ilyas%20Arete&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=32&desc=Talk%20·%20Sketch%20·%20Build%20·%20Launch&descAlignY=56&descSize=18" width="100%" alt="Neon wave header — Ilyas Arete"/>
 
-<a href="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&pause=900&color=22D3EE&center=true&vCenter=true&width=620&lines=Web+Developer+%7C+Builder+%7C+Problem+Solver;Building+10+live+tools%2C+games+%26+labs;AES-256+%7C+WebAudio+%7C+Canvas+%7C+Web+Crypto;Zero-build.+Zero-install.+100%25+client-side.">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&pause=900&color=22D3EE&center=true&vCenter=true&width=620&lines=Web+Developer+%7C+Builder+%7C+Problem+Solver;Building+10+live+tools%2C+games+%26+labs;AES-256+%7C+WebAudio+%7C+Canvas+%7C+Web+Crypto;Zero-build.+Zero-install.+100%25+client-side." alt="Typing SVG"/>
+<a href="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=850&color=F472B6&center=true&vCenter=true&width=720&lines=Web+Developer+%7C+Builder+%7C+Problem+Solver;AES-256+%7C+WebAudio+%7C+Canvas+%7C+Web+Crypto;10+live+products.+Zero+install.+Zero+sign-up.;Open+it+—+it+works.">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=850&color=F472B6&center=true&vCenter=true&width=720&lines=Web+Developer+%7C+Builder+%7C+Problem+Solver;AES-256+%7C+WebAudio+%7C+Canvas+%7C+Web+Crypto;10+live+products.+Zero+install.+Zero+sign-up.;Open+it+—+it+works." alt="Typing animation"/>
 </a>
 
-<img src="https://komarev.com/ghpvc/?username=iliyasarete&label=Profile%20views&color=0e75b6&style=for-the-badge" alt="Profile views"/>
-
-**🌐 Portfolio:** [iliyasarete.github.io](https://iliyasarete.github.io) — every project below is **live**, click and play.
+<a href="https://komarev.com/ghpvc/?username=iliyasarete&label=PROFILE%20VIEWS&color=00F5D4&style=for-the-badge"><img src="https://komarev.com/ghpvc/?username=iliyasarete&label=PROFILE%20VIEWS&color=00F5D4&style=for-the-badge" alt="Profile views"/></a>
+<a href="https://github.com/iliyasarete?tab=followers"><img src="https://img.shields.io/github/followers/iliyasarete?label=FOLLOW&style=for-the-badge&logo=github&color=8B5CF6" alt="GitHub followers"/></a>
+<a href="https://iliyasarete.github.io"><img src="https://img.shields.io/badge/PORTFOLIO-iliyasarete.github.io-22D3EE?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
 
 </div>
 
 ---
 
-## 👋 About me
-
-I'm **Ilyas Arete** — a web developer who builds things people can *actually use*: security tools, music studios, code playgrounds, games and study/productivity apps — all running instantly in the browser with no build step, no sign-up and no server bills.
-
-- 🔐 I build **real systems**: AES-256 encryption, WebAudio synthesis, canvas engines, CSV parsers, quiz generators
-- ⚡ Philosophy: **open it → it works.** One HTML file, maximum magic
-- 🎯 Currently: sharpening flagship projects and learning something hard every week
-- 📫 Reach me via [my portfolio](https://iliyasarete.github.io)
+## <img src="https://img.shields.io/badge/-ABOUT_ME-0B0F2A?style=for-the-badge" alt="About me"/> 👋
 
 <div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=iliyasarete&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" height="165" alt="GitHub stats"/>
-<img src="https://github-readme-streak-stats.demolab.com/?user=iliyasarete&theme=tokyonight&hide_border=true" height="165" alt="GitHub streak"/>
+
+```js
+const ilyas = {
+  role:      "Web Developer",
+  builds:    ["security tools", "music studios", "code playgrounds",
+              "photo editors", "games", "study & productivity apps"],
+  stack:     ["JavaScript", "Canvas 2D", "WebAudio", "Web Crypto", "HTML/CSS"],
+  languages: ["Talk", "Sketch", "Build", "Launch"],
+  motto:     "Open it → it works. One file, maximum magic.",
+  available: true // ← currently open to projects & collaborations
+};
+
+while (alive) {
+  learnSomethingHard();
+  build();
+  ship();
+  repeat();
+}
+```
+
+</div>
+
+- 🔐 I build **real systems** — AES-256 encryption, synthesized audio, canvas engines, CSV parsers, quiz generators
+- ⚡ **Zero-build philosophy:** no installs, no sign-ups, no servers — just open and go
+- 🎯 **10 live products** and counting, every single one works in your browser right now
+- 📫 **Portfolio:** [iliyasarete.github.io](https://iliyasarete.github.io)
+
+<div align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=iliyasarete&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&border_radius=18" height="170" alt="GitHub stats"/>
+<img src="https://github-readme-streak-stats.demolab.com/?user=iliyasarete&theme=tokyonight&hide_border=true&border_radius=18" height="170" alt="GitHub streak stats"/>
 </div>
 
 <div align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=iliyasarete&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="150" alt="Top languages"/>
-<img src="https://github-profile-trophy.vercel.app/?username=iliyasarete&theme=onedark&no-bg=true&margin-w=15" height="150" alt="Trophies"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=iliyasarete&layout=compact&theme=tokyonight&hide_border=true&border_radius=18&langs_count=8" height="155" alt="Top languages"/>
+<img src="https://github-profile-trophy.vercel.app/?username=iliyasarete&theme=tokyonight&no-bg=true&margin-w=15&rank=SECRET%2CAAA%2CAA%2CA%2CB%2CC" height="155" alt="GitHub trophies"/>
 </div>
 
 ---
 
-## 🛠️ My stack
+## <img src="https://img.shields.io/badge/-MY_STACK-0B0F2A?style=for-the-badge" alt="My stack"/> 🛠️
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=html,css,js,nodejs,git,github,vscode,npm&theme=light&perline=8" alt="Tech stack"/>
+<img src="https://skillicons.dev/icons?i=html,css,js,nodejs,git,github,vscode,npm&theme=dark&perline=8" alt="Tech stack icons"/>
 </div>
 
-**Core:** HTML5 · CSS3 · Vanilla JavaScript · Canvas 2D · WebAudio API · Web Crypto API · Git & GitHub
-**Style:** zero-framework where it counts — fast, dependency-light, offline-friendly
+<div align="center">
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Canvas](https://img.shields.io/badge/Canvas_2D-22D3EE?style=for-the-badge&logo=html5&logoColor=white)
+![WebAudio](https://img.shields.io/badge/WebAudio-F472B6?style=for-the-badge&logoColor=white)
+![WebCrypto](https://img.shields.io/badge/Web_Crypto-00F5D4?style=for-the-badge&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+</div>
 
 ---
 
-## 🚀 Featured projects — all live, click to play
+## <img src="https://img.shields.io/badge/-FEATURED_PROJECTS-0B0F2A?style=for-the-badge" alt="Featured projects"/> 🚀
 
-### 🏆 The Flagships (hard mode)
+> **⭐ Every project below is LIVE — click ▶ and play. No download. No install.**
 
-| Project | What it does | Try it |
-|---|---|---|
-| 🔐 **CipherVault** | Real **AES-256-GCM** file/text encryption (PBKDF2 ×210k), Caesar auto-cracker, secret locker | [▶ Live](https://iliyasarete.github.io/CipherVault/) · [Code](https://github.com/iliyasarete/CipherVault) |
-| 🎛️ **BeatForge** | Browser music studio — synthesized drums, piano synth, visualizer, recorder. **Zero audio files** | [▶ Live](https://iliyasarete.github.io/BeatForge/) · [Code](https://github.com/iliyasarete/BeatForge) |
-| ⚡ **CodeForge** | Live HTML/CSS/JS playground — sandboxed preview, console bridge, templates, export | [▶ Live](https://iliyasarete.github.io/CodeForge/) · [Code](https://github.com/iliyasarete/CodeForge) |
-| 🖼️ **PixelForge** | Pro image editor — 8 live filters, presets, histogram, before/after, WebP export | [▶ Live](https://iliyasarete.github.io/PixelForge/) · [Code](https://github.com/iliyasarete/PixelForge) |
+### 🏆 The Flagships — hard mode
 
-### 🧰 Everyday tools (actually useful)
+| | Project | What it does | |
+|:---:|---|---|---|
+| 🔐 | **CipherVault** | Real **AES-256-GCM** file/text encryption (PBKDF2 ×210k), Caesar auto-cracker, secret locker | [▶ Live](https://iliyasarete.github.io/CipherVault/) · [💻 Code](https://github.com/iliyasarete/CipherVault) |
+| 🎛️ | **BeatForge** | Browser music studio — synthesized drums, piano synth, visualizer, recorder. **Zero audio files** | [▶ Live](https://iliyasarete.github.io/BeatForge/) · [💻 Code](https://github.com/iliyasarete/BeatForge) |
+| ⚡ | **CodeForge** | Live HTML/CSS/JS playground — sandboxed preview, console bridge, templates, export | [▶ Live](https://iliyasarete.github.io/CodeForge/) · [💻 Code](https://github.com/iliyasarete/CodeForge) |
+| 🖼️ | **PixelForge** | Pro image editor — 8 live filters, presets, histogram, before/after, WebP export | [▶ Live](https://iliyasarete.github.io/PixelForge/) · [💻 Code](https://github.com/iliyasarete/PixelForge) |
 
-| Project | What it does | Try it |
-|---|---|---|
-| ⬇️ **LinkVault** | Universal link downloader with progress, history & optional yt-dlp server mode | [▶ Live](https://iliyasarete.github.io/LinkVault/) · [Code](https://github.com/iliyasarete/LinkVault) |
-| 🧰 **OmniTools** | 12 tools in one private page — QR, passwords, converters, EMI/BMI, JSON… | [▶ Live](https://iliyasarete.github.io/OmniTools/) · [Code](https://github.com/iliyasarete/OmniTools) |
-| 📊 **DataLens** | Paste any CSV → instant charts, statistics & auto insights | [▶ Live](https://iliyasarete.github.io/DataLens/) · [Code](https://github.com/iliyasarete/DataLens) |
-| 🌊 **FlowFocus** | Productivity OS — Pomodoro, drag kanban, habit streaks, notes, weekly chart | [▶ Live](https://iliyasarete.github.io/FlowFocus/) · [Code](https://github.com/iliyasarete/FlowFocus) |
+### 🧰 Everyday tools — actually useful
+
+| | Project | What it does | |
+|:---:|---|---|---|
+| ⬇️ | **LinkVault** | Universal link downloader — live progress, history, optional yt-dlp server mode | [▶ Live](https://iliyasarete.github.io/LinkVault/) · [💻 Code](https://github.com/iliyasarete/LinkVault) |
+| 🧰 | **OmniTools** | 12 tools in one private page — QR, passwords, converters, EMI/BMI, JSON & more | [▶ Live](https://iliyasarete.github.io/OmniTools/) · [💻 Code](https://github.com/iliyasarete/OmniTools) |
+| 📊 | **DataLens** | Paste any CSV → instant charts, statistics & auto insights | [▶ Live](https://iliyasarete.github.io/DataLens/) · [💻 Code](https://github.com/iliyasarete/DataLens) |
+| 🌊 | **FlowFocus** | Productivity OS — Pomodoro, drag kanban, habit streaks, notes, weekly chart | [▶ Live](https://iliyasarete.github.io/FlowFocus/) · [💻 Code](https://github.com/iliyasarete/FlowFocus) |
 
 ### 🎓 Study & play
 
-| Project | What it does | Try it |
-|---|---|---|
-| 🎓 **ExamLab** | Paste notes → auto-generated **MCQs, flashcards & timed quiz** | [▶ Live](https://iliyasarete.github.io/ExamLab/) · [Code](https://github.com/iliyasarete/ExamLab) |
-| 🕹️ **ArcadeZone** | 6 mini-games — Snake, Flappy, 2048, Memory, unbeatable Tic-Tac-Toe AI, Breakout | [▶ Live](https://iliyasarete.github.io/ArcadeZone/) · [Code](https://github.com/iliyasarete/ArcadeZone) |
-
----
-
-## 🐍 Watch the snake eat my contributions
+| | Project | What it does | |
+|:---:|---|---|---|
+| 🎓 | **ExamLab** | Paste notes → auto-generated **MCQs, flashcards & timed quiz** | [▶ Live](https://iliyasarete.github.io/ExamLab/) · [💻 Code](https://github.com/iliyasarete/ExamLab) |
+| 🕹️ | **ArcadeZone** | 6 mini-games — Snake, Flappy, 2048, Memory, unbeatable Tic-Tac-Toe AI, Breakout | [▶ Live](https://iliyasarete.github.io/ArcadeZone/) · [💻 Code](https://github.com/iliyasarete/ArcadeZone) |
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/iliyasarete/iliyasarete/output/snake.svg" alt="Snake eating my GitHub contributions"/>
+
+⭐ **Found something useful? A star makes my day (and the algorithm's).** ⭐
+
 </div>
 
 ---
 
-## 📈 Activity
+## <img src="https://img.shields.io/badge/-CONTRIBUTION_SNAKE-0B0F2A?style=for-the-badge" alt="Contribution snake"/> 🐍
 
 <div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=iliyasarete&theme=react-dark&hide_border=true&area=true" width="95%" alt="Contribution activity graph"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/iliyasarete/iliyasarete/output/snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/iliyasarete/iliyasarete/output/snake.svg"/>
+  <img alt="Snake eating my GitHub contributions" src="https://raw.githubusercontent.com/iliyasarete/iliyasarete/output/snake.svg"/>
+</picture>
 </div>
 
+---
+
+## <img src="https://img.shields.io/badge/-ACTIVITY-0B0F2A?style=for-the-badge" alt="Activity"/> 📈
+
+<div align="center">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=iliyasarete&theme=react-dark&hide_border=true&area=true&custom_title=iliyasarete%27s%20Contribution%20Graph" width="96%" alt="Contribution activity graph"/>
+</div>
+
+---
+
 <div align="center">
 
-### 🤝 Let's build something people can't ignore
+## 🤝 Let's build something people can't ignore
 
-[**🌐 Portfolio**](https://iliyasarete.github.io) · [**💻 All repositories**](https://github.com/iliyasarete?tab=repositories) · [**⭐ Star something**](https://github.com/iliyasarete?tab=repositories)
+<a href="https://iliyasarete.github.io"><img src="https://img.shields.io/badge/-PORTFOLIO-22D3EE?style=for-the-badge" alt="Portfolio"/></a>
+<a href="https://github.com/iliyasarete?tab=repositories"><img src="https://img.shields.io/badge/-ALL_REPOSITORIES-8B5CF6?style=for-the-badge" alt="All repositories"/></a>
+<a href="https://github.com/iliyasarete?tab=followers"><img src="https://img.shields.io/badge/-FOLLOW-F472B6?style=for-the-badge" alt="Follow"/></a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,14,37&height=110&section=footer" width="100%" alt="footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer" width="100%" alt="Neon wave footer"/>
 
 </div>
